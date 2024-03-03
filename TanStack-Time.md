@@ -23,7 +23,8 @@ While most major databases and public API’s have the ability to return dates i
 
 ## The Case For ‘Simple’ Dates
 Dates as Date objects are extremely difficult to use in memoization methods, as you are most likely presented with a fresh object (new Date(value)) every time. While there are ways to hack around this, it is far easier to use simple values (strings or numbers). Remote API’s will always accept/return date time representations in either string or numeric format as well.
-API Methods
+
+## API Methods
 This is a short list of methods that the API should have
 
 * parse() - Default parser used in the API for creating a Date object from an RFC 3339 date time string or other Date
